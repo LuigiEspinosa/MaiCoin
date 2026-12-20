@@ -1,0 +1,3 @@
+# Keeps ws on a patched release until ethers, which pins an exact ws version, ships one.
+overrides:
+  ws: ^8.23.2
